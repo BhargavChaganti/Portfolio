@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Home</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">DevOps Portfolio</div>
+            <ul class="nav-links">
+                <li><a href="/" class="active">Home</a></li>
+                <li><a href="/about">About</a></li>
+                <li><a href="/health">Health Check</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section class="hero">
+            <h1>Welcome to My DevOps Portfolio</h1>
+            <p>A simple Flask web application integrated with a complete GitHub Actions CI/CD pipeline, Docker, and Render deployment.</p>
+        </section>
+
+        <section class="features">
+            <h2>Project Highlights</h2>
+            <div class="grid">
+                <div class="card">
+                    <h3>Flask Application</h3>
+                    <p>Lightweight Python web app with clean routing and health check endpoints.</p>
+                </div>
+                <div class="card">
+                    <h3>Dockerized</h3>
+                    <p>Containerized using a clear, minimal single-stage Dockerfile.</p>
+                </div>
+                <div class="card">
+                    <h3>Automated CI/CD</h3>
+                    <p>Automated 3-job GitHub Actions pipeline: Test, Build & Push, and Deploy.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 DevOps Portfolio Project | DockerHub: bhargav497</p>
+    </footer>
+</body>
+</html>

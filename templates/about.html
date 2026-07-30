@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - About</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">DevOps Portfolio</div>
+            <ul class="nav-links">
+                <li><a href="/">Home</a></li>
+                <li><a href="/about" class="active">About</a></li>
+                <li><a href="/health">Health Check</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section class="content-block">
+            <h1>About This Project</h1>
+            <p>This project demonstrates a full end-to-end DevOps deployment pipeline built specifically for coursework and demonstration.</p>
+        </section>
+
+        <section class="content-block">
+            <h2>CI/CD Pipeline Flow</h2>
+            <ol class="pipeline-list">
+                <li><strong>Local Project:</strong> Development in Flask using standard HTML/CSS.</li>
+                <li><strong>Git Commit & Push:</strong> Code pushed to GitHub repository.</li>
+                <li><strong>GitHub Actions (Job 1 - Test):</strong> Automated test suite validation.</li>
+                <li><strong>GitHub Actions (Job 2 - Build & Push):</strong> Build Docker image and push to DockerHub (bhargav497).</li>
+                <li><strong>GitHub Actions (Job 3 - Deploy):</strong> Trigger Render deployment using web service hook.</li>
+                <li><strong>Application Live:</strong> Render pulls the latest image and runs the container.</li>
+            </ol>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 DevOps Portfolio Project | DockerHub: bhargav497</p>
+    </footer>
+</body>
+</html>
